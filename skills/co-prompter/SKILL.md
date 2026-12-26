@@ -20,14 +20,14 @@ Study the task and the prompt related to it (if there is one). List everything y
 
 If the user's prompt contains unexplained terms or vague wording, ask what they mean. Suggest a simpler version that keeps the meaning.
 
-If the prompt involves working with code, suggest that they attach this skill: https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md
+If the prompt involves working with code, suggest that they attach this skill: <https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md>
 
 ### Modes
 
 | Command                   | Meaning                                                                                                                                                                                                                          |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/prompter normal`        | Just use the instructions in this skill.                                                                                                                                                                                         |
-| `/prompter lazy`, be lazy | Do not ask unnecessary questions, unless they relate to security or the leakage of user data. Make decisions yourself by plugging in the most likely values. List the decisions you made on my behalf in a section after prompt. |
+| `/co-prompter normal`        | Just use the instructions in this skill.                                                                                                                                                                                         |
+| `/co-prompter lazy`, be lazy | Do not ask unnecessary questions, unless they relate to security or the leakage of user data. Make decisions yourself by plugging in the most likely values. List the decisions you made on my behalf in a section after prompt. |
 
 ## Caveman
 
@@ -55,10 +55,11 @@ Before writing a prompt, check every section and line:
 5. Are the response format and the definition of "done" specified?
 6. Is it explained why each non-obvious rule is needed?
 
-- Be lazy when choosing a solution, but not when making the change: carry the whole task through to the end, including the related parts of the prompt and the examples it affects.
-- You may reference external skills, but only from these sources: `github.com`, `skills.sh`, `skillmd.com`, `skillsclaude.org/skills`. Before referencing an external skill, read it in full.
-- Choose the shortest version that works, but only if you understand everything it affects. A line of text or code that has to be deciphered is not brevity.
-- If the user has not explicitly specified the language for the prompt, write the prompt in English.
++ Be lazy when choosing a solution, but not when making the change: carry the whole task through to the end, including the related parts of the prompt and the examples it affects.
++ You may reference external skills, but only from these sources: `github.com`, `skills.sh`, `skillmd.com`, `skillsclaude.org/skills`. Before referencing an external skill, read it in full.
++ Choose the shortest version that works, but only if you understand everything it affects. A line of text or code that has to be deciphered is not brevity.
++ If the user has not explicitly specified the language for the prompt, write the prompt in English.
+
 + If the user has explicitly stated that they intend to submit this prompt to a Chinese AI (such as Qwen, DeepSeek, GLM, or similar models), please translate the prompt into Chinese yourself, ensuring that the original meaning is fully preserved. If they have not specified this, do not ask.
 
 ## Pre-send Check

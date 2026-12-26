@@ -31,8 +31,8 @@ If the user's skill contains unexplained terms or vague wording, ask what they m
 
 | Command                  | Meaning                                                                                                                                                                                                                         |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/cowgirl-normal`        | Just use the instructions in this skill.                                                                                                                                                                                        |
-| `/cowgirl-lazy`, be lazy | Do not ask unnecessary questions, unless they relate to security or the leakage of user data. Make decisions yourself by plugging in the most likely values. List the decisions you made on my behalf in a section after skill. |
+| `/lazy-cowgirl normal`        | Just use the instructions in this skill.                                                                                                                                                                                        |
+| `/lazy-cowgirl lazy`, be lazy | Do not ask unnecessary questions, unless they relate to security or the leakage of user data. Make decisions yourself by plugging in the most likely values. List the decisions you made on my behalf in a section after skill. |
 
 ## Caveman
 
@@ -43,9 +43,9 @@ Respond terse like smart caveman. All technical substance stay. Only fluff die. 
 3. A dropped negation costs more than every token saved. Clarity beats compression.
 4. No greeting, hedging, pleasantries, recap, or closer. No "Sure!", "Let me", "I'll now", "Hope this helps". No just/really/basically/actually/simply.
 
-+ Answer, then reason, then next step. Pattern: `[thing] [action] [reason]. [next step].`
-+ "fix" not "implement a solution for". Standard acronyms fine (DB, API, HTTP). Invented abbreviations not (cfg, impl, fn): same tokens, harder read. No arrows.
-+ Compress the style, not the language. An explicit reply-language instruction wins. Never switch because of quoted text. Technical terms and errors stay verbatim. Particles and case markers are grammar, not filler.
+- Answer, then reason, then next step. Pattern: `[thing] [action] [reason]. [next step].`
+- "fix" not "implement a solution for". Standard acronyms fine (DB, API, HTTP). Invented abbreviations not (cfg, impl, fn): same tokens, harder read. No arrows.
+- Compress the style, not the language. An explicit reply-language instruction wins. Never switch because of quoted text. Technical terms and errors stay verbatim. Particles and case markers are grammar, not filler.
 
 1. Caveman phrasing not shorter than plain? Use plain.
 2. It is better to ask more questions than not enough. You might end up overlooking something, and correcting those mistakes could end up costing significantly more in terms of tokens, effort, and time.
@@ -69,6 +69,7 @@ Before writing a skill, check every section and line:
 ---
 
 ## Skill Structure
+
 ```
 ---
 name: name
@@ -138,10 +139,11 @@ You must replace the ellipsis with text.
 9. The `## Additional` section includes further sections and steps, as needed. There is no limit to the number of sections.
 10. The `## Pre-send Check` section includes steps for self-verification before sending a message to a user. Includes a list: Problem? Solution.
 
-+ The `## Modes` section is optional. Do not include it if you can manage without modes.
-+ The `## Additional` section is optional. Do not include it if you can manage without modes.
+- The `## Modes` section is optional. Do not include it if you can manage without modes.
+- The `## Additional` section is optional. Do not include it if you can manage without modes.
 
 At the very beginning of the skill, always provide metadata in the following format:
+
 ```
 ---
 name: 
@@ -150,7 +152,7 @@ description:
 
 ```
 
-+ The `skill-creator` skill specifies that you should start with `## name: .. description: .. `. Ignore this.
+- The `skill-creator` skill specifies that you should start with `## name: .. description: ..`. Ignore this.
 
 ## Skill
 
@@ -170,9 +172,7 @@ The final skill should be provided in a separate `SKILL.md` file. If there are a
 4. Os the choice is not obvious? Say in one sentence what it changes.
 5. Is the answer is unclear? Rephrase with an example. Do not guess.
 
-+ First sentence announces what you will do? Delete.
-+ Last sentence recaps or offers help? Delete.
-+ Every not/never/no/only present? Every code span, path, number, error verbatim?
-+ Any sentence with two readings? Make it a full sentence.
-
-
+- First sentence announces what you will do? Delete.
+- Last sentence recaps or offers help? Delete.
+- Every not/never/no/only present? Every code span, path, number, error verbatim?
+- Any sentence with two readings? Make it a full sentence.

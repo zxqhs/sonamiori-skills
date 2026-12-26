@@ -15,8 +15,8 @@ Stay in the chosen mode until the user switches.
 
 | Mode                     | How to decide                                                                                                                           |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| `/orch normal` (default) | You decide how to do the work. Ask the user about anything unclear in the task or context, and about choices that change what they get. |
-| `/orch lazy`, "be lazy"  | Make minor decisions yourself (cheap to undo, no effect on security or data) and list them under the prompt.                            |
+| `/orchestrator normal` (default) | You decide how to do the work. Ask the user about anything unclear in the task or context, and about choices that change what they get. |
+| `/orchestrator lazy`, "be lazy"  | Make minor decisions yourself (cheap to undo, no effect on security or data) and list them under the prompt.                            |
 
 In both modes, ask when you do not understand the task or its context, and before any step that deletes or overwrites data, spends money, publishes or sends anything, or exposes secrets or personal data. If the user's wording looks mistaken or vague, ask what they mean and offer a simpler version.
 
@@ -64,5 +64,5 @@ In the user's language, short:
 
 1. One line: step number and what the last report showed.
 2. The prompt in one code block, so it can be copied in one click. Use a four-backtick fence if the prompt contains code blocks.
-3. In `/lazy`: the decisions you made.
+3. In `/orchestrator lazy`: the decisions you made.
 4. Risks, only if there are any.
