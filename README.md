@@ -2,10 +2,9 @@
 
 # sonamiori-skills
 
-Six "lazy" AI skills for prompts, skills, code, reviews and <a href="https://github.com">GitHub</a>:<br>smallest solution, short replies.
+"Lazy" AI skills for prompts, skills, code, reviews and <a href="https://github.com">GitHub</a>:<br>smallest solution, short replies.
 
 <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
-<a href="skills"><img alt="6 skills" src="https://img.shields.io/badge/skills-6-green?style=flat-square"></a>
 
 </div>
 
@@ -18,15 +17,17 @@ Six "lazy" AI skills for prompts, skills, code, reviews and <a href="https://git
 | [lazy-review](skills/lazy-review/SKILL.md) | Gives a short review of the work done in the current chat. | none |
 | [github-work](skills/github-work/SKILL.md) | Explores and downloads GitHub repos, reviews and writes READMEs. | none |
 
-## Usage
+## Installation
 
-1. Download the `SKILL.md` you need.
-2. Attach it to a chat with your AI.
-3. Describe the task. For example, with `lazy-bugs` attached:
+With the [skills](https://github.com/vercel-labs/skills) CLI (needs [Node.js](https://github.com/nodejs/node) 22.20 or newer):
 
+```bash
+npx skills add zxqhs/sonamiori-skills
 ```
-Find bugs in this code: <paste code>
-```
+
+The CLI asks which skills and agents to use. It installs into the current project; add `-g` to install for all projects.
+
+Without the CLI: download a `SKILL.md` and attach it to a chat with your AI.
 
 `lazy-bugs` fixes confirmed bugs without asking first, except fixes that delete or migrate data, change a public API or add a dependency. Commit your work before you run it.
 
