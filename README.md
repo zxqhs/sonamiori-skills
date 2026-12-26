@@ -10,9 +10,9 @@
 
 | Skill | What it does | Modes |
 | --- | --- | --- |
-| [orchestrator](skills/orchestrator/SKILL.md) | Plans a task and writes prompts for a weaker AI in another app. You carry messages between them. | `/orch normal`, `/orch lazy` |
-| [co-prompter](skills/co-prompter/SKILL.md) | Writes and shortens prompts. | `/prompter normal`, `/prompter lazy` |
-| [lazy-cowgirl](skills/lazy-cowgirl/SKILL.md) | Writes and improves skills. | `/cowgirl-normal`, `/cowgirl-lazy` |
+| [orchestrator](skills/orchestrator/SKILL.md) | Plans a task and writes prompts for a weaker AI in another app. You carry messages between them. | `/orchestrator normal`, `/orchestrator lazy` |
+| [co-prompter](skills/co-prompter/SKILL.md) | Writes and shortens prompts. | `/co-prompter normal`, `/co-prompter lazy` |
+| [lazy-cowgirl](skills/lazy-cowgirl/SKILL.md) | Writes and improves skills. | `/lazy-cowgirl normal`, `/lazy-cowgirl lazy` |
 | [lazy-bugs](skills/lazy-bugs/SKILL.md) | Finds and fixes bugs, ranked by danger. | none |
 | [lazy-review](skills/lazy-review/SKILL.md) | Gives a short review of the work done in the current chat. | none |
 | [github-work](skills/github-work/SKILL.md) | Explores and downloads GitHub repos, reviews and writes READMEs. | none |
