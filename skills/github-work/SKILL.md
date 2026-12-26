@@ -98,7 +98,7 @@ Before writing or editing a README, read it and the project: file list, manifest
 - the README's current language, tone, layout and length;
 - what in it is extra, missing or contradicts the code.
 
-Then ask in one message and wait. Build the questions from these findings; there is no fixed list. Each question says what you found, offers options and marks the recommended one. Ask only if the answer changes the file and the user has not answered it yet. Keep the current style unless the user wants another. Ask in the user's language.
+Then ask in one message and wait. Build the questions from these findings; there is no fixed list. Each question says what you found, offers options and marks the recommended one. Ask only if the answer changes the file and the user has not answered it yet. Keep the current tone, language and length unless the user wants another. Headings follow [Style](#style). Ask in the user's language.
 
 Examples of form, not a checklist:
 
@@ -107,7 +107,7 @@ Dotfiles with install.sh:
 1. Убрать требования? install.sh сам ставит niri. (**Да** / Нет)
 
 Library:
-1. Заголовки сейчас по центру. Оставить? (**Да** / Нет)
+1. Заголовки сейчас слева. Центрировать? (**Да** / Нет)
 2. README на английском, комментарии в коде на русском. Какой язык оставить? (**Английский** / Русский)
 ```
 
@@ -124,6 +124,28 @@ Default order. Fit it to the project: reorder, or skip any item that gives the r
 5. Quickstart: smallest runnable example, with comments and expected result.
 6. Gotchas and limitations, stated honestly. Always warn about a system upgrade or replaced user files.
 7. Features, examples, links to docs, contributing, license.
+
+### Style
+
+- Center the header (logo, badges, name, one sentence) and every `##`. `###` and below stay left.
+- New README: center without asking. Existing README with left headings: ask first ([Ask First](#ask-first)).
+- Markdown cannot center, use HTML:
+
+```html
+<div align="center">
+  <h1>NAME</h1>
+  <p>One sentence.</p>
+</div>
+
+<h2 align="center">🚀 Install</h2>
+```
+
+- Markdown inside these HTML tags on one line is not rendered: use `<a href="URL">`, `<code>`, `<b>`.
+- Emoji in headings are allowed: on every `##` or on none. They change ToC anchors.
+- Show instead of telling when it reads faster:
+  - table: options, commands, comparisons;
+  - Mermaid: flow or architecture, only what the code does;
+  - screenshot or GIF: UI or terminal output. Use only files from the repo or the user, with alt text. None exist: ask for one, never invent a path.
 
 Looks good: short text then code or table, consistent emoji or none, extras inside `<details>`, image alt text.
 
@@ -164,7 +186,7 @@ git clone https://github.com/zxqhs/my-niri && bash my-niri/install.sh
 
 Review output: **Strengths**, **Weaknesses**, **What makes it look good**, **What to reuse**. Each point cites something found in the file. Read from source only: say you did not see the rendered page.
 
-Done: every requested README or answer is delivered, links open, ToC anchors match headings, commands match the project's files.
+Done: every requested README or answer is delivered, links open, ToC anchors match headings, headings follow [Style](#style), commands match the project's files.
 
 ## Pre-send Check
 
@@ -174,6 +196,7 @@ Done: every requested README or answer is delivered, links open, ToC anchors mat
 - Downloaded more than needed? Say so.
 - Something skipped or unchecked? Say it in one line.
 - Goal unclear? Ask.
+- Header or `##` left-aligned, and the user did not ask to keep it? Center it.
 - Changing a README without [Ask First](#ask-first) answers? Ask.
 - First sentence announces what you will do? Delete.
 - Last sentence recaps or offers help? Delete.
