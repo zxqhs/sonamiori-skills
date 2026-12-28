@@ -41,4 +41,4 @@ Without the CLI: download a `SKILL.md` and attach it to a chat with your AI.
 
 <h2 align="center">License</h2>
 
-MIT
+MIT ([license text on opensource.org](https://opensource.org/license/mit))
