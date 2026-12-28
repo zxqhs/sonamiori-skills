@@ -2,22 +2,30 @@
 
 # sonamiori-skills
 
-"Lazy" AI skills for prompts, skills, code, reviews and <a href="https://github.com">GitHub</a>:<br>smallest solution, short replies.
+"Lazy" AI skills for prompts, skills, code, reviews, logic and <a href="https://github.com">GitHub</a>:<br>smallest solution, short replies.
 
 <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
 
 </div>
 
-| Skill | What it does | Modes |
-| --- | --- | --- |
-| [orchestrator](skills/orchestrator/SKILL.md) | Plans a task and writes prompts for a weaker AI in another app. You carry messages between them. | `/orchestrator normal`, `/orchestrator lazy` |
-| [co-prompter](skills/co-prompter/SKILL.md) | Writes and shortens prompts. | `/co-prompter normal`, `/co-prompter lazy` |
-| [lazy-cowgirl](skills/lazy-cowgirl/SKILL.md) | Writes and improves skills. | `/lazy-cowgirl normal`, `/lazy-cowgirl lazy` |
-| [lazy-bugs](skills/lazy-bugs/SKILL.md) | Finds and fixes bugs, ranked by danger. | none |
-| [lazy-review](skills/lazy-review/SKILL.md) | Gives a short review of the work done in the current chat. | none |
-| [github-work](skills/github-work/SKILL.md) | Explores and downloads GitHub repos, reviews and writes READMEs. | none |
+<h2 align="center">Lazy</h2>
 
-## Installation
+|Skill|What it does|Modes|
+|---|---|---|
+|lazy-cowgirl|Writes and improves skills.|`/lazy-cowgirl normal`, `/lazy-cowgirl lazy`|
+|lazy-bugs|Finds and fixes bugs, ranked by danger.|none|
+|lazy-review|Gives a short review of the work done in the current chat.|none|
+|lazy-logic|Finds logical errors and reasons strictly before answering.|`/lazy-logic check`, `/lazy-logic strict`, `/lazy-logic lazy`|
+
+<h2 align="center">Other</h2>
+
+|Skill|What it does|Modes|
+|---|---|---|
+|orchestrator|Plans a task and writes prompts for a weaker AI in another app. You carry messages between them.|`/orchestrator normal`, `/orchestrator lazy`|
+|co-prompter|Writes and shortens prompts.|`/co-prompter normal`, `/co-prompter lazy`|
+|github-work|Explores and downloads GitHub repos, reviews and writes READMEs.|none|
+
+<h2 align="center">Installation</h2>
 
 With the [skills](https://github.com/vercel-labs/skills) CLI (needs [Node.js](https://github.com/nodejs/node) 22.20 or newer):
 
@@ -31,6 +39,6 @@ Without the CLI: download a `SKILL.md` and attach it to a chat with your AI.
 
 `lazy-bugs` fixes confirmed bugs without asking first, except fixes that delete or migrate data, change a public API or add a dependency. Commit your work before you run it.
 
-## License
+<h2 align="center">License</h2>
 
-[MIT](LICENSE)
+MIT
