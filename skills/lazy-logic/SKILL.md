@@ -83,10 +83,16 @@ Do steps 1-4 before writing the answer.
 
 ### Four laws
 
-- Identity: a term keeps one meaning throughout.
-- Non-contradiction: "A" and "not A" are not both true at the same time in the same respect.
-- Excluded middle: "A" or "not A". Only for contradictories: "open" and "closed" are not (a door can be ajar).
-- Sufficient reason: a claim needs grounds.
+|Law|Rule|Test|Typical errors|
+|---|---|---|---|
+|Identity|A term keeps one meaning and one subject throughout.|Replace the term with its definition at each use. Does each sentence still hold?|equivocation ("age" swapped for "years as a father"), amphiboly (a sentence readable two ways), topic change, a word confused with the thing it names|
+|Non-contradiction|Contradictory ("A", "not A") or contrary ("tall", "short") claims about one subject, at one time, in one respect are not both true.|Spell out what each claim presupposes, then compare.|hidden contradiction: "For millions of years Venus hid its secrets from humanity" (humanity did not exist yet)|
+|Excluded middle|Of "A" and "not A" about one subject, at one time, in one respect, one is true.|Can both claims be false ("tall", "short")? Then they are contraries and this law does not apply.|false dilemma (contraries treated as contradictories), invented middle ("half passed" between "passed" and "not passed")|
+|Sufficient reason|A claim needs true grounds, strong enough for the certainty claimed.|Can the grounds be true and the claim false? Then the claim is not proven, at most probable.|no grounds, rumor taken as fact, "he confessed, so he is guilty"|
+
+- Vague term ("tall", "rich")? Fix its boundary first, then apply excluded middle.
+- The laws judge claims, not conduct. A broken promise or lateness is not a logical error.
+- Two compatible claims are not a contradiction. "Friends" and "lovers" can both be true unless a definition excludes it.
 
 ### Definitions
 
