@@ -41,6 +41,7 @@ Ask before writing, because a wrong guess costs a whole iteration of the executo
 4. What goes in and what must come out?
 5. How will you check that it is done?
 6. Are new dependencies allowed?
+7. Reads output of another program or API? Ask for a real sample, because a guessed format passes guessed tests.
 
 - Send the questions in one message. Offer 2–4 options where possible and mark the recommended one.
 - An answer is unclear, or opens a new question? Ask again.
@@ -76,6 +77,12 @@ Take the first option that fully works:
 - Options of equal size? Take the one correct on edge cases.
 - Comment only the why, in one line. Mark a known limit: `shortcut: <limit>, <when to upgrade>`.
 - New non-trivial logic leaves one small test or assert-based self-check.
+- Never guess an external format, API or flag: read its source or docs, or capture real output. Build test fixtures from that (strip personal data), else the test only confirms the guess. Cannot check? Write "not verified".
+- One path per job. No fallbacks or "any shape" parsers for cases nobody observed: they hide a broken main path.
+- Catch specific exceptions. Never swallow one silently. An error message names the real cause, not a guessed one.
+- Before killing, overwriting or trusting a process or file, check it is the exact one you mean: a saved PID can be reused, a file name can match another program.
+- README and messages speak to the end user: no instructions meant for you, no acceptance checklist, no "verified" or "never fails" without a test. Say each fact once.
+- Before finishing, delete unused code and keys, redundant conditions, repeated calls, comments that explain nothing.
 - Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, hardware calibration, anything the user asked for.
 
 End your reply with one or two lines: what you skipped or did not check, and any risk.
