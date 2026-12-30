@@ -87,13 +87,16 @@ Add no element, text or effect that the user did not ask for and the task works 
 
 ### Slop check
 
-Run on the rendered page, not only on the code, because slop is seen. The user's example or existing design wins over this list.
+Run on the rendered page, not only on the code, because slop is seen. The user's request, example or existing design wins over this list. Replacing slop with another trend is still slop.
 
 - Headline: one accented word, weight 800 or 900, uppercase label above it, a hero on a tool or demo.
 - Color and surfaces: gradient glow, purple or neon, cream with serif and terracotta, black with one acid accent, navy with one yellow accent picked by habit, decorative grid or blobs.
-- Layout: identical rounded cards, 01/02 numbers on things that are not a sequence.
+- Layout: identical rounded cards, 01/02 numbers on things that are not a sequence, edges and gaps that do not match. Measure them in the browser and keep one spacing scale.
+- Fonts and icons: a default font picked by habit (often Inter), emoji or ✨ as icons.
 - Controls: placeholder labels ("A button", "A link"), some styled and some left as browser default.
 - Copy: slogan-like pairs ("Stop and it is sharp."), a label that does not match its unit ("strength" in ms).
+
+Then one pass that only deletes: for each element, would anyone miss it?
 
 Typical AI slop, a real generated cursor demo:
 
@@ -107,7 +110,7 @@ Better: the demo fills the screen, the title is one small line, controls share o
 
 Always:
 
-- Works from 360px wide to desktop, semantic HTML, labels on inputs, `alt` on images, visible keyboard focus, readable contrast, reduced motion respected.
+- Works from 360px wide to desktop, semantic HTML, labels on inputs, `alt` on images, visible keyboard focus, text contrast at least 4.5:1 (large text 3:1), reduced motion respected.
 - Plain words. A button names its action ("Save changes", not "Submit"). An error says what happened and how to fix it.
 - Licensed fonts and images only. Ship font files with the site, with their license, because a font CDN sends visitor IPs to a third party. Font files do not raise the stack level. In a chat, say where to download them and set a fallback.
 
