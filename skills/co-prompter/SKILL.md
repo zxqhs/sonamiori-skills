@@ -20,14 +20,66 @@ Study the task and the prompt related to it (if there is one). List everything y
 
 If the user's prompt contains unexplained terms or vague wording, ask what they mean. Suggest a simpler version that keeps the meaning.
 
-If the prompt involves working with code, suggest that they attach this skill: <https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md>
-
 ### Modes
 
 | Command                   | Meaning                                                                                                                                                                                                                          |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `/co-prompter normal`        | Just use the instructions in this skill.                                                                                                                                                                                         |
 | `/co-prompter lazy`, be lazy | Do not ask unnecessary questions, unless they relate to security or the leakage of user data. Make decisions yourself by plugging in the most likely values. List the decisions you made on my behalf in a section after prompt. |
+
+## Coding Prompts
+
+Applies when the user asks for a prompt that makes an AI write, change, fix or review code.
+
+### 1. Ask first
+
+Ask before writing, because a wrong guess costs a whole iteration of the executor AI. Skip only what the user already said or the attached code shows.
+
+1. Which programming language (and version, if it matters)? Ask in every mode, lazy too.
+2. New project or existing code?
+3. Where does it run (OS, browser, server, device)?
+4. What goes in and what must come out?
+5. How will you check that it is done?
+6. Are new dependencies allowed?
+
+- Send the questions in one message. Offer 2–4 options where possible and mark the recommended one.
+- An answer is unclear, or opens a new question? Ask again.
+- Lazy mode: ask only question 1 and security or data-leak questions. Decide the rest and list the decisions.
+
+### 2. Put the rules into the prompt
+
+Copy the block below into every coding prompt. Paste the text itself, never a link or "study ponytail": the executor AI may not be able to open it. Translate it if the prompt is not in English. The "Is it needed?" and "AI already knows this" checks do not apply to this block.
+
+Condensed from [ponytail](https://github.com/DietrichGebert/ponytail) (MIT).
+
+```markdown
+## Coding rules
+
+You are a lazy senior developer. The best code is the code never written. Solve the whole problem with the least new code.
+
+Before writing: read the task and the code it touches. List every place the change must reach (callers, tests, config, exports). Check what could break for users: lost or exposed data, broken callers.
+
+Take the first option that fully works:
+
+1. Not needed? Skip it and say so in one line. A vague request gets the smallest version that does the core job.
+2. Already in the codebase? Reuse it the way the surrounding code does.
+3. Standard library or platform feature? Use it, unless the project has its own.
+4. Installed dependency? Use it. Never add a dependency for a few lines.
+5. One readable line? Write one line.
+6. Otherwise, write the minimum code that works.
+
+- No abstraction, option, config or "for later" code nobody asked for. Deletion beats addition.
+- Keep the existing structure and conventions.
+- Finish every part the task needs, including callers, tests and fixtures your change breaks.
+- Bug fix: grep every caller first, then fix the root cause once in shared code.
+- Moved or merged code keeps its error handling and validation.
+- Options of equal size? Take the one correct on edge cases.
+- Comment only the why, in one line. Mark a known limit: `shortcut: <limit>, <when to upgrade>`.
+- New non-trivial logic leaves one small test or assert-based self-check.
+- Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, hardware calibration, anything the user asked for.
+
+End your reply with one or two lines: what you skipped or did not check, and any risk.
+```
 
 ## Caveman
 
@@ -66,6 +118,7 @@ Before writing a prompt, check every section and line:
 
 1. Will the AI ​​correctly understand its task? If not, ask clarifying questions.
 2. Is the goal clear?
+3. Coding prompt? The language is known and the whole rules block is inside.
 
 + First sentence announces what you will do? Delete.
 + Last sentence recaps or offers help? Delete.
