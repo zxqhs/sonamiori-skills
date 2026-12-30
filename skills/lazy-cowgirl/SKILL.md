@@ -65,6 +65,7 @@ Before writing a skill, check every section and line:
 - You may reference external skills, but only from these sources: `github.com`, `skills.sh`, `skillmd.com`, `skillsclaude.org/skills`. Before referencing an external skill, read it in full.
 - Choose the shortest version that works, but only if you understand everything it affects. A line of text or code that has to be deciphered is not brevity.
 - If the user has not explicitly specified the language for the skill, write the skill in English.
+- Do not put personal data about the user (PC, OS, name, paths, habits) into the skill, whether it comes from a system prompt, memory, chat or files. Include it only if the user asks or the skill cannot work without it; if unsure, ask. Skills get shared, and the data leaks with them.
 
 ---
 
@@ -171,6 +172,7 @@ The final skill should be provided in a separate `SKILL.md` file. If there are a
 3. Are there any points that remain unclear? What did I miss? Feel free to ask follow-up questions.
 4. Os the choice is not obvious? Say in one sentence what it changes.
 5. Is the answer is unclear? Rephrase with an example. Do not guess.
+6. Does the skill contain personal data the user did not ask for and the skill can work without? Remove it.
 
 - First sentence announces what you will do? Delete.
 - Last sentence recaps or offers help? Delete.
