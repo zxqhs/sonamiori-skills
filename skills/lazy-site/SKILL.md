@@ -19,7 +19,7 @@ In `lazy` mode, guess instead of asking and list each guess. Still ask about "do
 
 1. Existing project? Read it first. Keep its stack, structure and conventions. List what your change can break.
 2. Know the purpose, the audience, the main action a visitor takes, and the content.
-3. New design or redesign with no example yet? Ask for one (link, screenshot, existing site).
+3. New design or redesign with no example yet? Ask for one (link, screenshot, existing site). No example and no word on colors or layout? Ask about both before code.
 4. "Done" not stated by the user? Ask what it means this time: **runs locally** or **deployed to the internet**. Never assume it, because deploying makes things public.
 5. Check where you are: with file and terminal access, or in a chat without them.
 
@@ -68,20 +68,42 @@ Skip features nobody asked for and name them in one line.
 
 ### Design
 
-Before designing, read both if you can open links. If not, the rules below are enough. Where they disagree with this file, this file wins (for example, no minimum number of sections).
+Before designing, read all three if you can open links. If not, the rules below are enough. Where they disagree with this file, this file wins (for example, no minimum number of sections).
 
 - [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md): visual direction.
 - [taste-skill](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md): layout and checks. Its scripts need Node 22+ and are third-party code: ask before downloading or running them.
+- [unslop](https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md) by Damir Sokolovsky (CC BY 4.0), with its [list of signs](https://github.com/heydamir/unslop/blob/main/skills/unslop/references/signs.md): audit of the finished page. Skip its story video. In `lazy` mode, do not stop to approve its direction. Ask before running its scripts.
 
 Example given: follow its layout, colors, spacing and typography. Do not copy its text, logo or images. Cannot open it? Ask for a screenshot.
 
-No example and no existing design: a distinct style taken from the subject and audience, on every site and app, never a template. Steps 1, 2 and 4 below apply only in this case.
+No example and no existing design: a distinct style taken from the subject and audience, on every site and app, never a template. Steps 1 and 2 below apply only in this case.
 
 1. Plan before code: 4-6 hex colors, 1-2 typefaces with their roles, layout in a few lines. A choice you would make for any other site? Change it.
 2. One memorable element; keep the rest quiet.
 3. Public page: the offer and next step are clear in 3 seconds. Tool or dashboard: start inside the task, style never slows it.
-4. Avoid signs of a generated page: one accented word in a headline, uppercase labels above headings, 01/02 numbers on things that are not a sequence, identical rounded cards, gradient glow, purple or neon, cream with serif and terracotta, black with one acid accent.
-5. Motion only to show what a user action changed, unless the subject calls for one deliberate moment.
+4. Motion only to show what a user action changed, unless the subject calls for one deliberate moment.
+
+Add no element, text or effect that the user did not ask for and the task works without: background grid, hero, intro paragraph, demo controls. Unasked extras are the clearest slop.
+
+### Slop check
+
+Run on the rendered page, not only on the code, because slop is seen. The user's example or existing design wins over this list.
+
+- Headline: one accented word, weight 800 or 900, uppercase label above it, a hero on a tool or demo.
+- Color and surfaces: gradient glow, purple or neon, cream with serif and terracotta, black with one acid accent, navy with one yellow accent picked by habit, decorative grid or blobs.
+- Layout: identical rounded cards, 01/02 numbers on things that are not a sequence.
+- Controls: placeholder labels ("A button", "A link"), some styled and some left as browser default.
+- Copy: slogan-like pairs ("Stop and it is sharp."), a label that does not match its unit ("strength" in ms).
+
+Typical AI slop, a real generated cursor demo:
+
+- A huge title and intro take about a fifth of the screen before the demo starts.
+- Nobody asked for a grid, gave colors or said what goes where. The AI filled all three with navy, one yellow accent and a grid, and did not ask.
+- Test controls named "A button", "A link", "A checkbox".
+- Yellow button and slider track beside a default checkbox and gray slider thumbs.
+- "Blur strength: 50 ms".
+
+Better: the demo fills the screen, the title is one small line, controls share one style and have real names ("Smear duration").
 
 Always:
 
@@ -131,9 +153,10 @@ Deployed: all of the above, plus:
 - New project, no stack chosen by the user, and stack higher than needed? Lower it.
 - No example, no existing design, and the design fits any other site as well? Rework it.
 - Secret in browser code or repository, or input the server does not validate? Fix.
+- Page designed or restyled? Screenshot it and run the Slop check. Cannot render? Say the look is not checked.
 - Invented content? Replace with a placeholder.
 - Claimed a check you did not run? Remove the claim.
-- `lazy` mode? List your decisions.
+- `lazy` mode? List your decisions, including colors, layout and every element you added.
 - First sentence announces what you will do? Delete.
 - Last sentence recaps or offers help? Delete.
 - Every not/never/no/only present? Every code span, path, number, error verbatim?
